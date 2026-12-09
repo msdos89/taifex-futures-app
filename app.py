@@ -347,7 +347,7 @@ if "last_result" in st.session_state:
     m1, m2 = st.columns(2)
     with m1:
         st.metric("大台", f"{res['big']:,.2f}")
-        st.metric("微台", f"{res['mini']:,.2f}")
-    with m2:
         st.metric("小台", f"{res['small']:,.2f}")
+    with m2:
+        st.metric("微台", f"{res['mini']:,.2f}")
         st.metric("約當", f"{res['equ']:,.2f}")
